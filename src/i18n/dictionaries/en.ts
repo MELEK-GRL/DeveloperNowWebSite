@@ -30,7 +30,7 @@ const en = {
     contact: "Contact",
   },
   hero: {
-    eyebrow: "Independent product studio · İzmir, Türkiye",
+    eyebrow: "Independent product studio · Türkiye",
     title: "Building Digital Products That Make Everyday Life Better.",
     subtitle:
       "Independent software developer building mobile products at the intersection of health technology, personal development, and scalable software.",
@@ -47,7 +47,7 @@ const en = {
     eyebrow: "About the founder",
     title: "One builder, the whole product.",
     paragraphs: [
-      "I'm Melek Gürel, an independent software developer and product founder based in İzmir. DeveloperNow is where I design, build and maintain my own digital products — from the first idea to the version running on people's phones.",
+      "I'm Melek Gürel, an independent software developer and product founder based in Türkiye. DeveloperNow is where I design, build and maintain my own digital products — from the first idea to the version running on people's phones.",
       "My work sits on React Native for mobile and on backend services I write and operate myself, in Node.js and in .NET. I care about shipping products that are genuinely useful, that stay reliable after launch, and that can grow without becoming expensive to run.",
     ],
     ownsTitle: "What I take care of, end to end",

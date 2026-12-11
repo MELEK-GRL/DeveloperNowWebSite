@@ -9,7 +9,7 @@ export const siteConfig = {
   url: (process.env.NEXT_PUBLIC_SITE_URL ?? "https://developer-now.vercel.app").replace(/\/$/, ""),
   founder: {
     name: "Melek Gürel",
-    location: "İzmir, Türkiye",
+    location: "Türkiye",
     email: "melekgrl35@gmail.com",
     github: "https://github.com/MELEK-GRL",
     githubHandle: "MELEK-GRL",

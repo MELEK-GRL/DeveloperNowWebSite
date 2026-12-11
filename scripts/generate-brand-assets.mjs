@@ -44,7 +44,7 @@ const og = `
   <text x="80" y="290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF">Building Digital Products That</text>
   <text x="80" y="366" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" fill="#FFFFFF">Make Everyday Life Better.</text>
   <text x="80" y="440" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="28" fill="${lav200}">Health Tracker AI · Manifest — independently built by Melek Gürel</text>
-  <text x="80" y="560" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="${lav300}" letter-spacing="3">INDEPENDENT PRODUCT STUDIO · İZMİR, TÜRKİYE</text>
+  <text x="80" y="560" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="22" fill="${lav300}" letter-spacing="3">INDEPENDENT PRODUCT STUDIO · TÜRKİYE</text>
 </svg>`;
 
 const icon = async (file) =>

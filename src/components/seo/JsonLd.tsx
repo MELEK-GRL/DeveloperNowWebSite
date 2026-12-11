@@ -22,7 +22,7 @@ export default function JsonLd({ locale }: { locale: Locale }) {
         name: siteConfig.founder.name,
         jobTitle: dict.founder.role,
         email: `mailto:${siteConfig.founder.email}`,
-        address: { "@type": "PostalAddress", addressLocality: "İzmir", addressCountry: "TR" },
+        address: { "@type": "PostalAddress", addressCountry: "TR" },
         sameAs: [siteConfig.founder.github, siteConfig.founder.linkedin],
       },
       {

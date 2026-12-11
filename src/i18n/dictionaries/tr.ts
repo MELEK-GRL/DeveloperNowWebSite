@@ -28,7 +28,7 @@ const tr: Dictionary = {
     contact: "İletişim",
   },
   hero: {
-    eyebrow: "Bağımsız ürün stüdyosu · İzmir, Türkiye",
+    eyebrow: "Bağımsız ürün stüdyosu · Türkiye",
     title: "Günlük Hayatı Kolaylaştıran Dijital Ürünler Geliştiriyorum.",
     subtitle:
       "Sağlık teknolojisi, kişisel gelişim ve ölçeklenebilir yazılımın kesişiminde mobil ürünler geliştiren bağımsız yazılım geliştirici.",
@@ -45,7 +45,7 @@ const tr: Dictionary = {
     eyebrow: "Kurucu hakkında",
     title: "Tek geliştirici, ürünün tamamı.",
     paragraphs: [
-      "Ben Melek Gürel; İzmir'de yaşayan bağımsız bir yazılım geliştirici ve ürün kurucusuyum. DeveloperNow, kendi dijital ürünlerimi tasarladığım, geliştirdiğim ve sürdürdüğüm yer — ilk fikirden insanların telefonunda çalışan sürüme kadar.",
+      "Ben Melek Gürel; Türkiye'de yaşayan bağımsız bir yazılım geliştirici ve ürün kurucusuyum. DeveloperNow, kendi dijital ürünlerimi tasarladığım, geliştirdiğim ve sürdürdüğüm yer — ilk fikirden insanların telefonunda çalışan sürüme kadar.",
       "Mobil tarafta React Native, arka planda ise kendim yazıp işlettiğim Node.js ve .NET servisleriyle çalışıyorum. Gerçekten işe yarayan, yayından sonra da güvenilir kalan ve çalıştırması pahalılaşmadan büyüyebilen ürünler çıkarmayı önemsiyorum.",
     ],
     ownsTitle: "Uçtan uca üstlendiğim işler",
